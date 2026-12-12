@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "crmodVersion":  "v1.12.2",
+    "crmodVersion":  "v1.12.3",
     "published":  [
                       {
                           "id":  "crmod.asynccreator",
@@ -667,9 +667,9 @@
                       },
                       {
                           "id":  "crmod.skin",
-                          "version":  "1.5.1",
+                          "version":  "1.6.0",
                           "dll":  "BepInEx/plugins/CRMod.WizardSkin.dll",
-                          "sha256":  "c0bdd69d46fee3b0f73fbcb1d164296101b710dc3ac09b599cde67b2ead5e131",
+                          "sha256":  "e4a7df9633708f0b7ca579e89e22c9fc9e3a11c9d0658796ad246ce9e6fcfd97",
                           "description":  "Battle cosmetics",
                           "extra":  [
 
