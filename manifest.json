@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "crmodVersion":  "v1.12.3",
+    "crmodVersion":  "v1.13.0",
     "published":  [
                       {
                           "id":  "crmod.asynccreator",
@@ -34,9 +34,9 @@
                       },
                       {
                           "id":  "crmod.battleemotes",
-                          "version":  "1.1.0",
+                          "version":  "1.1.1",
                           "dll":  "BepInEx/plugins/CRMod.BattleEmotes.dll",
-                          "sha256":  "c27458206239b680c1c18d8775f17966fb9f7b28a4ad313052e0803520774eaf",
+                          "sha256":  "1b7753995e2cbea424e7b119527238c896d27dbee5b1482b7dd931d0b12f82e1",
                           "description":  "Pixelart emote animations in battle chat",
                           "extra":  [
 
@@ -44,9 +44,9 @@
                       },
                       {
                           "id":  "crmod.botcamp",
-                          "version":  "1.1.1",
+                          "version":  "1.1.2",
                           "dll":  "BepInEx/plugins/CRMod.BotCamp.dll",
-                          "sha256":  "0a6a6bce50b1491cadbb301691efa36d128abe93ddc4625e274b58f8d0b55d4b",
+                          "sha256":  "2c3a99a60729844a25a10055b6d91b6c4bd64c20681248024631aed1b2dd7708",
                           "description":  "Play against custom AI",
                           "extra":  [
 
@@ -108,9 +108,9 @@
                       },
                       {
                           "id":  "crmod.gearshift",
-                          "version":  "1.0.0",
+                          "version":  "1.0.1",
                           "dll":  "BepInEx/plugins/CRMod.GearShift.dll",
-                          "sha256":  "93db275be0290028e65eb84e929ed7a24f01d81ad39c0594262c7e7eb82b4b93",
+                          "sha256":  "5a3c25ef1527eda74544518b869d9e8cb80fd10de89add261d4f8f5806c9de17",
                           "description":  "Switch active equipment from main screen",
                           "extra":  [
 
@@ -128,9 +128,9 @@
                       },
                       {
                           "id":  "crmod.infinitewardrobe",
-                          "version":  "1.0.4",
+                          "version":  "1.0.5",
                           "dll":  "BepInEx/plugins/CRMod.InfiniteWardrobe.dll",
-                          "sha256":  "1c9b930d935dff25c5f02609a48da2fd08f7568a3db7dcf5d55e8e67ed492a33",
+                          "sha256":  "761824e859a9a016014387ab288118b468875770b20fafe6c8d3875bf457e17b",
                           "description":  "Unlimited local equipment configs",
                           "extra":  [
 
@@ -147,6 +147,16 @@
                                     ]
                       },
                       {
+                          "id":  "crmod.magememo",
+                          "version":  "1.0.0",
+                          "dll":  "BepInEx/plugins/CRMod.MageMemo.dll",
+                          "sha256":  "a70afabd4dbbed3cb6e2859a39835fb115cab99f711f4a2e8d3608766653476d",
+                          "description":  "Notepad per online battle",
+                          "extra":  [
+
+                                    ]
+                      },
+                      {
                           "id":  "crmod.mapcam",
                           "version":  "1.4.0",
                           "dll":  "BepInEx/plugins/CRMod.MapCam.dll",
@@ -158,9 +168,9 @@
                       },
                       {
                           "id":  "crmod.mappreview",
-                          "version":  "1.0.6",
+                          "version":  "1.0.7",
                           "dll":  "BepInEx/plugins/CRMod.MapPreview.dll",
-                          "sha256":  "8e365925e6a5c805c64559139b8d346a6a6a9e2a0cc0da6a34aea86c63fce815",
+                          "sha256":  "3dbacc689de8e3f0cb1fa755a6d3255ceb9476a8b3d6d831912f0190aae68f48",
                           "description":  "Map preview in the lobby",
                           "extra":  [
                                         {
@@ -627,9 +637,9 @@
                       },
                       {
                           "id":  "crmod.mapsetup",
-                          "version":  "1.0.8",
+                          "version":  "1.0.9",
                           "dll":  "BepInEx/plugins/CRMod.MapSetup.dll",
-                          "sha256":  "8d8fb51be3280ab77b7a9b508dc8ff224bfb716f10dd4116a7e0973636ee6b07",
+                          "sha256":  "0e3d03fbc705a4a6c5931528f3b6a686172bccf2cefa7e7d1657bc1fec6654ba",
                           "description":  "Team setup overlay for 6-player lobbies",
                           "extra":  [
 
@@ -657,9 +667,9 @@
                       },
                       {
                           "id":  "crmod.setupwizard",
-                          "version":  "1.1.0",
+                          "version":  "1.1.1",
                           "dll":  "BepInEx/plugins/CRMod.SetupWizard.dll",
-                          "sha256":  "bde87101a8ed35ba97da6321f83e13b784b4d2c772865466f82e94a9e80081a0",
+                          "sha256":  "299b79c105b6922aeb8eac6ec4391d2e82381395d41e06c7dd770abe3d24f2ff",
                           "description":  "Lobby manager",
                           "extra":  [
 
@@ -667,9 +677,9 @@
                       },
                       {
                           "id":  "crmod.skin",
-                          "version":  "1.6.0",
+                          "version":  "1.6.1",
                           "dll":  "BepInEx/plugins/CRMod.WizardSkin.dll",
-                          "sha256":  "e4a7df9633708f0b7ca579e89e22c9fc9e3a11c9d0658796ad246ce9e6fcfd97",
+                          "sha256":  "3f635dff085e77998748741806140c12670cafb0cdb12c0c81139c278d0fae62",
                           "description":  "Battle cosmetics",
                           "extra":  [
 
@@ -687,9 +697,9 @@
                       },
                       {
                           "id":  "crmod.teamping",
-                          "version":  "1.1.0",
+                          "version":  "1.1.1",
                           "dll":  "BepInEx/plugins/CRMod.TeamPing.dll",
-                          "sha256":  "b04f95e64b1773359b4edfeb3a32c29a4b19e69415629eed7f1b04829d0c0a60",
+                          "sha256":  "d0f0dd1b9389f26963984d3a5b298e63e2555211979e9820250a92413be6c459",
                           "description":  "Ping markers on the battle map",
                           "extra":  [
 
