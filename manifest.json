@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "crmodVersion":  "v1.13.0",
+    "crmodVersion":  "v1.13.1",
     "published":  [
                       {
                           "id":  "crmod.asynccreator",
@@ -64,9 +64,9 @@
                       },
                       {
                           "id":  "crmod.chaosmanager",
-                          "version":  "2.0.1",
+                          "version":  "2.0.2",
                           "dll":  "BepInEx/plugins/CRMod.ChaosManager.dll",
-                          "sha256":  "2b01445bd0dcec39a0c9798377351d388a85db16fd936dac1392d2679823f891",
+                          "sha256":  "6f31558c67e9590023731828a9337a6f45a09c85e18362f5c1264c208ebfe2e9",
                           "description":  "",
                           "extra":  [
 
