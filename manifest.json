@@ -80,7 +80,7 @@
                           "id":  "crmod.chatcommands",
                           "version":  "1.3.1",
                           "dll":  "BepInEx/plugins/CRMod.ChatCommand.dll",
-                          "sha256":  "a676120db4cbad326bb8b98722572e2621cd91682c963a8e811b171d979c4a1d",
+                          "sha256":  "207387d6c030261de39c7a632dcf4cae00e0cf63b9b2f4f5a6ba4db6562d68eb",
                           "description":  "Report commands in chat",
                           "extra":  [
 
