@@ -2,13 +2,13 @@
 
 > *Because 1.13 was never the end.*
 
-Snapshot Games may have laid down their staffs, but the arcane fires have not gone cold. With the magic of artificial intelligence and the stubbornness of a Chaos wizard who just won't disbelieve, **Blubber** proudly presents twenty-four client-side mods for [Chaos Reborn](https://store.steampowered.com/app/319050/Chaos_Reborn/), requiring no server-side sorcery.
+Snapshot Games may have laid down their staffs, but the arcane fires have not gone cold. With the magic of artificial intelligence and the stubbornness of a Chaos wizard who just won't disbelieve, **Blubber** proudly presents twenty-five client-side mods for [Chaos Reborn](https://store.steampowered.com/app/319050/Chaos_Reborn/), requiring no server-side sorcery.
 
 *May your casts be true, your illusions undetected, and your Gooey Blob land exactly where intended.*
 
 ---
 
-## ✨ Mods v1.13.3
+## ✨ Mods v1.14.0
 
 > Note: The last official game version is 1.13. This community patch virtually increases the game version to 1.14 by adding various modifications, bundled in CRMod. As CRMod itself is subject to continuous development, it has its own independent version.
 
@@ -154,6 +154,28 @@ The game limits how many equipment configurations you can store on the server, a
 A **+** button on the equipping screen saves a local copy of the current configuration. Click a local config to load it back to the server, delete it, or rename it. When you want to promote a local config to the server, the mod handles the upload automatically. If the server is full, it offers to save an existing server config locally so its slot can be reused for the upload.
  
 Local configs are stored in `BepInEx/config/CRMod.InfiniteWardrobe.json`.
+
+---
+
+### 🍀 Limbo Luck `[Ctrl+L]`
+
+Limbo giveth, Limbo taketh away. This mod keeps count.
+
+Find out whether the dice are against you or whether it only feels that way. Limbo Luck compares the chances of your rolls in online battles with what
+really happened, for casting, attack, defence and engagement. Press **Ctrl+L** or click the cosmic balance in battle to open the window.
+
+| View | Shows |
+|---|---|
+| This game | The current battle, optionally for all players |
+| Recent | All battles since your last reset |
+| Total | Everything since you installed the mod |
+
+Each line comes with a verdict from *Very unlucky* to *Very lucky*. The **?** button explains all numbers and lets you make the window see-through.
+
+> 🎲 Give it time: a single game has only a few rolls, so *This game* can be far off without meaning anything. The more rolls you collect, the more
+*Recent* and *Total* tell you about your luck. A few hundred are a good start.
+
+> ⚠️ Statistics are stored on your machine only.
 
 ---
 
@@ -316,7 +338,7 @@ For the **first installation**, apply the following steps:
    - **Linux/Mac:** see [below](#linux--mac)
 
    > ⚠️ Make sure you download the BepInEx version that matches your Chaos Reborn installation (32/64 bit). In your Chaos Reborn folder you will find either `ChaosRebornWin64.exe` or `ChaosRebornWin32.exe`. Use BepInEx 5.4.x only - version 6 is not compatible.
-2. Download **`CRMod-v1.13.3.zip`** from the [Releases page](https://github.com/wwwweb/CRMod/releases) and extract it into the same folder. The files will drop into the right places automatically
+2. Download **`CRMod-v1.14.0.zip`** from the [Releases page](https://github.com/wwwweb/CRMod/releases) and extract it into the same folder. The files will drop into the right places automatically
    > 🧙 Advanced wizardry: Those who know what they are doing may alternatively download individual mod files or clone the repository directly into their Chaos Reborn folder.
 3. Launch the game once, then close it. BepInEx will finalize its setup.
 4. Launch the game again. Now the mods are active.
@@ -351,6 +373,7 @@ ChaosReborn\
             CRMod.GearShift.dll
             CRMod.HeightMap.dll
             CRMod.InfiniteWardrobe.dll
+            CRMod.LimboLuck.dll
             CRMod.LinkSwap.dll
             CRMod.MageMemo.dll
             CRMod.MapCam.dll
