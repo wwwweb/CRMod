@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "crmodVersion":  "v1.13.3",
+    "crmodVersion":  "v1.14.0",
     "published":  [
                       {
                           "id":  "crmod.asynccreator",
@@ -132,6 +132,16 @@
                           "dll":  "BepInEx/plugins/CRMod.InfiniteWardrobe.dll",
                           "sha256":  "761824e859a9a016014387ab288118b468875770b20fafe6c8d3875bf457e17b",
                           "description":  "Unlimited local equipment configs",
+                          "extra":  [
+
+                                    ]
+                      },
+                      {
+                          "id":  "crmod.limboluck",
+                          "version":  "1.0.0",
+                          "dll":  "BepInEx/plugins/CRMod.LimboLuck.dll",
+                          "sha256":  "a0d1554a8abafb9a7fa640b5b77943e7929b40ad208147c9dcece7b3e1619d41",
+                          "description":  "Compares your dice luck with the odds",
                           "extra":  [
 
                                     ]
