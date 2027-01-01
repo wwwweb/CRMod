@@ -8,7 +8,7 @@ Snapshot Games may have laid down their staffs, but the arcane fires have not go
 
 ---
 
-## ✨ Mods v1.14.0
+## ✨ Mods v1.15.0
 
 > Note: The last official game version is 1.13. This community patch virtually increases the game version to 1.14 by adding various modifications, bundled in CRMod. As CRMod itself is subject to continuous development, it has its own independent version.
 
@@ -16,7 +16,9 @@ Snapshot Games may have laid down their staffs, but the arcane fires have not go
 
 Ever tried to run a taboo match in async, only to find the controls missing?
 
-In live lobbies, Reward and Taboo controls are available directly in the UI. In **async lobbies**, these controls are missing entirely. This mod fills that gap. Taboos and rewards can be set and viewed by using an enhanced UI that is enabled by pressing **F8** on the async games lobby screen. Alternatively, chat commands can be used for configuration without using the enhanced UI.
+In live lobbies, Reward and Taboo controls are available directly in the UI. In **async lobbies**, these controls are missing entirely. This mod fills that gap. Taboos and rewards can be set and viewed in the wide lobby view. Alternatively, chat commands can be used for configuration without using the wide view.
+
+Click the **VIEW** button in the lobby or press **F8** to switch between the narrow lobby and the wide one with objectives, taboos and rewards. This works in every online lobby, live and async. Your choice is remembered for all lobbies.
 
 As the server does not store the configuration, all settings are reconstructed from chat history when you reopen the lobby. The mod only needs to be installed by the lobby creator. Other players can join without it. If you use the UI for setting taboos, do not forget to post the setting by `/sharelong`, so non-mod users know about them.
 
@@ -47,10 +49,10 @@ Fixes a bug in the base game where UI elements (including wizard names) can beco
 See at a glance how many are ready to rumble.
  
 On the custom and ranked asynchronous games screen, this mod enhances the game list by changing the display content of some columns. 
-For custom games, the lobby name is shown instead of a raw battle ID. Press **F5** to scan all fully booked lobbies for their ready status. Your own ready status is shown with ✓ or ✗ in the turn column.
+For custom games, the lobby name is shown instead of a raw battle ID. Click **CHECK READY** or press **F5** to see how many wizards have joined, are still invited and are ready in each of your waiting lobbies. Your own ready status is shown with ✓ or ✗ in the turn column.
 Other columns are also adjusted to more meaningful values depending on the match state, on both the custom and ranked games screens.
 
-> ⚠️ Note: F5 works by automatically entering and exiting each lobby to gather ready information. This generates no more server requests than a wizard normally generates by entering each lobby, but in quicker succession. Please don't spam it.
+> ⚠️ Note: The check works by automatically entering and exiting each lobby to gather ready information. This generates no more server requests than a wizard normally generates by entering each lobby, but in quicker succession. Please don't spam it.
 
 ---
 
@@ -58,7 +60,7 @@ Other columns are also adjusted to more meaningful values depending on the match
  
 Say it with pixels.
  
-Trigger pixelart animations over the battle field through lobby chat. Type `!gg`, `!wp`, `!glhf`, `!mb` and many more to drop an animated emote; combine several in a single message (`!gg !wp`) to play them together. Use `!help` in battle chat to see the full list of available emotes.
+Trigger pixelart animations over the battle field. Click **EMOTE** in the battle mod menu (mod button at the top left) to see all emotes as pictures, hover over one for a preview and click it to send it to everyone. Or use the battle chat: type `!gg`, `!wp`, `!glhf`, `!mb` and many more to drop an animated emote; combine several in a single message (`!gg !wp`) to play them together. Use `!help` in battle chat to see the full list of available emotes.
  
 | Command (Battle Chat) | Effect |
 |---|---|
@@ -77,8 +79,11 @@ If you join an async battle after opponents have already played emotes since you
  
 Your lobby, your dress code.
  
-Press **F7** in an online custom lobby to open the Bot Camp overlay. Each slot shows a dropdown to pick the AI's equipment configuration. Choose any of your online configs to dress the AIs accordingly. When ready, click **Start Offline** to leave the online lobby and launch the battle locally against AI opponents.
-Enable **AI Duel** for equipped modes to use the AI duel logic which gives the AI a mana advantage dependent on the level you set.
+Click **BOTS** or press **F7** in an online custom lobby to open the Bot Camp window. Each slot shows a dropdown to pick the equipment: random equipment, a random one of your saved configs, or a specific online config. When ready, click **Start Offline** to leave the online lobby and launch the battle locally against AI opponents.
+
+Two options make the AI opponents tougher:
+- **Extra mana** gives them additional mana every turn, as much as you set (equipped modes only).
+- **Advanced AI (experimental)** replaces the AI of the game with one that plans its turns ahead (sort of). It needs more CPU power and up to two minutes per turn.
  
 ---
  
@@ -94,9 +99,9 @@ Adds a **Rematch** button to the end screen of async battles and duels where all
  
 One panel to rule them all.
  
-A mod manager button on the login screen opens a list of all installed CRMod mods. Enable or disable individual mods with a checkbox; the header checkbox toggles all at once. Disabled mods are moved out of `BepInEx/plugins/` on the next game launch and re-enabled when you check them again. 
+The **MODS** button on the login screen opens a list of all installed CRMod mods. Enable or disable individual mods with a checkbox; the header checkbox toggles all at once. Disabled mods are moved out of `BepInEx/plugins/` on the next game launch and re-enabled when you check them again. 
 
-Chaos Manager also provides a button to check for and install CRMod updates from this github repository.  
+Chaos Manager also provides a button to check for and install CRMod updates from this github repository. **Hotkeys** and **Mod guide** open the keyboard reference and this page in your browser. Check **Versions** to see the version of each mod and a button that opens the config folder.
 
 ---
 
@@ -104,7 +109,9 @@ Chaos Manager also provides a button to check for and install CRMod updates from
 
 Every great battle deserves a chronicle. 
 
-Adds commands for reporting to in-game chat. Reports are either posted to chat and clipboard, or directly to Discord
+Click **REPORT** on the end screen to see the finished match report. Pick one of your formats, then copy the report or send it to Discord (needs setup).
+
+The same works with commands in the battle chat:
 
 | Command | Effect |
 |---|---|
@@ -131,9 +138,9 @@ Corrects mini icons for Bodygear and Staff on the equipping screen.
 
 ### 🏎️ Gear Shift `[F3]`
 
-Wrong staff, right moment — swap your loadout without taking your hands off the wheel.
+Wrong staff, right moment - swap your loadout without taking your hands off the wheel.
 
-Press **F3** on any screen to open the Gear Shift overlay and switch your active equipment configuration on the spot, without visiting the equipping screen.
+Click the **GEAR** button at the top left of the online menu or press **F3** to open the Gear Shift window and switch your active equipment configuration on the spot, without visiting the equipping screen.
 
 ---
 
@@ -151,9 +158,11 @@ Your equipment, unlimited.
  
 The game limits how many equipment configurations you can store on the server, actually capping your number of builds. Infinite Wardrobe lifts that ceiling by saving configurations to a local archive. Once a configuration is stored locally, the online slot can be re-used for another configuration. Local configurations cannot be directly used in battle, but can be restored to an online slot. Local configs appear in **yellow** in the configuration list; configs with missing items appear in **red**.
 
-A **+** button on the equipping screen saves a local copy of the current configuration. Click a local config to load it back to the server, delete it, or rename it. When you want to promote a local config to the server, the mod handles the upload automatically. If the server is full, it offers to save an existing server config locally so its slot can be reused for the upload.
+The **chest** on the equipping screen saves a local copy of the current configuration. The chest at the end of each row in the configuration list copies or moves that configuration from the server to your local archive. A **globe** marks local configs that are also on the server.
+
+Click a local config to rename it, delete it, or bring it back with **Copy to server** or **Move to server**. If the server is full, click the configuration in the list that should make room.
  
-Local configs are stored in `BepInEx/config/CRMod.InfiniteWardrobe.json`.
+> ⚠️ Local configs exist on your machine only, in `BepInEx/config/CRMod.InfiniteWardrobe.json`. Back up this file before you reinstall the game or your computer.
 
 ---
 
@@ -162,7 +171,7 @@ Local configs are stored in `BepInEx/config/CRMod.InfiniteWardrobe.json`.
 Limbo giveth, Limbo taketh away. This mod keeps count.
 
 Find out whether the dice are against you or whether it only feels that way. Limbo Luck compares the chances of your rolls in online battles with what
-really happened, for casting, attack, defence and engagement. Press **Ctrl+L** or click the cosmic balance in battle to open the window.
+really happened, for casting, attack, defence and engagement. Click **LUCK** in the battle mod menu (mod button at the top left), press **Ctrl+L**, or click the cosmic balance in battle to open the window.
 
 | View | Shows |
 |---|---|
@@ -189,7 +198,7 @@ Changes the in game Discord link to the new [Chaos Reborn in Exile](https://disc
 
 Every wizard has a plan. This one remembers it.
 
-Adds a notepad to every online battle. Click the round indicator to open a window for free notes, for example plans for async games. Notes are stored locally per battle, so they are still there on your next turn.
+Adds a notepad to every online battle. Click the round indicator or **NOTES** in the battle mod menu (mod button at the top left) to open a window for free notes, for example plans for async games. Notes are stored locally per battle, so they are still there on your next turn.
 
 A ✎ next to the round indicator shows that a battle has notes, and blinks briefly when you enter the battle. Notes that have not been changed for 60 days are cleaned up automatically.
 
@@ -199,7 +208,7 @@ A ✎ next to the round indicator shows that a battle has notes, and blinks brie
 
 ### 🔭 Map Cam `[Ctrl+Scroll]` `[Alt+Move]` `[Ctrl+H]` `[Ctrl+ +/-]`
  
-See the bigger picture — or zoom in for the kill.
+See the bigger picture - or zoom in for the kill.
  
 Extends the camera zoom range beyond the game's defaults: hold **Ctrl** and scroll to zoom further in or out. Release Ctrl in the normal zoom range to snap back to standard limits; release it while zoomed beyond the normal range to stay at the current level.
 
@@ -209,13 +218,15 @@ Press **Ctrl+H** to hide the entire battle UI for clean screenshots. Press again
 
 Press **Ctrl+`+`/`-`** to increase or decrease zoom speed.
 
+Can't remember all that? Click **CAM** in the battle mod menu (mod button at the top left) to see the camera keys.
+
 ---
 
 ### 🗺️ Map Preview `[F9]`
 
 A wise wizard never steps onto a battlefield they haven't scouted.
 
-See a preview image of the current map right in the lobby before a single spell is committed. Toggle with **F9**, resize with **S/M/L/Max** buttons.
+See a preview image of the current map right in the lobby before a single spell is committed. Open it with the **MAP** button or **F9** and drag its edges to resize it. The button next to the X makes it as large as the screen allows.
 
 ---
 
@@ -223,7 +234,7 @@ See a preview image of the current map right in the lobby before a single spell 
 
 The art of war begins before the first creature is summoned.
 
-For **6-player lobby creators**: instantly assigns balanced teams for **3v3**, **2v2v2** or **2v4** with a single click. Appears automatically when you open a 6-player lobby. Law and Chaos, brought into balance, at least for the setup. Toggle with **F10**.
+For **6-player lobby creators**: instantly assigns balanced teams for **3v3**, **2v2v2** or **2v4** with a single click. Open it with the **TEAMS** button or **F10** as soon as all six slots are open or taken. The current setup is highlighted. Law and Chaos, brought into balance, at least for the setup.
 
 ---
  
@@ -231,7 +242,7 @@ For **6-player lobby creators**: instantly assigns balanced teams for **3v3**, *
  
 Fortune favors the bold — and the unprepared.
  
-Adds a **Random Equip** button to the equipping screen. It rolls a random Staff, Gear, and all Talismans from your inventory. **Roll again** re-rolls everything; **Cancel** restores your configuration from before the first roll.
+Adds a **RANDOM EQUIP** button to the equipping screen, below the talismans. It rolls a random Staff, Gear, and all Talismans from your inventory. **ROLL AGAIN** re-rolls everything; **CANCEL** restores your configuration from before the first roll.
 
 ---
  
@@ -239,15 +250,17 @@ Adds a **Random Equip** button to the equipping screen. It rolls a random Staff,
  
 Every great duel deserves to be remembered.
  
-Export any finished battle to a `.chaos.gz` file with `/export [name]` in the battle chat. If the optional name is omitted, the file is named after the battle. Replays are listed on the login screen and can be launched with a single click. 
+Click **SAVE REPLAY** on the end screen to keep a finished battle. To choose the name yourself, type `/export [name]` in the battle chat; without a name, the file is named after the battle.
+
+The **REPLAYS** button on the login screen lists all your replays. Click one to watch it, or delete it from the list.
  
 | Command (Battle Chat) | Effect |
 |---|---|
 | `/export [name]` | Saves the finished battle as a `.chaos.gz` file. |
  
-Replay files are stored in `BepInEx/config/replays/`. Replay files are small (about 10 KBytes per file) and can be manually shared amongst wizards.
+Replay files are stored in `BepInEx/config/replays/`; **Open folder** in the replay list takes you there. They are small (about 10 KBytes per file) and can be manually shared amongst wizards.
  
-> ⚠️ The `/export` command is only available after the battle has ended.
+> ⚠️ Saving is only possible after the battle has ended.
 
 ---
 
@@ -279,7 +292,9 @@ If a wizard's taboo combination matches one of the known wizard classes, the cla
 
 Point your allies where the magic happens.
 
-Press **Ctrl+P** and right-click any tile during battle to place a ping marker visible to your team. Cycle through modes with **Ctrl+P**: in team games **Off → Team → All**, in FFA **Off → All → Private**. One marker per player, automatically expires after one round. Right-click an existing marker in Off mode to dismiss it locally.
+Click **PING** in the battle mod menu (mod button at the top left) or press **Ctrl+P**, then left-click any tile to place a ping marker. Each further click on **PING** or press of **Ctrl+P** switches the mode, and the button shows the current one: in team games **OFF → TEAM → ALL**, in FFA **OFF → ALL → PRIV** (only you see it). Right-click or Escape cancels.
+
+The marker is a pin in your player color. There is one per player, and it expires after one round. Right-click a marker to hide it on your screen.
 
 > ⚠️ Only players that have the Team Ping mod installed can see the pings. The ping is transmitted via in-game chat. For other mod users, this is invisible. For players without the mod, a short `CRMod.Ping` message appears in chat.
 
@@ -291,17 +306,19 @@ Press **Ctrl+P** and right-click any tile during battle to place a ping marker v
 
 Let your aura speak for itself.
 
-Lets you set the displayed skin for any wizard in the game, independently for each one. The skin is only visible on your own screen; other players see your and their own skins as usual. Use **F4** to toggle the overlay, **↑/↓** to select a wizard, **←/→** to cycle through skins (Apprentice → Forgemaster → Wizard Lord → Wizard King → Demigod → God).
+Lets you set the displayed skin for any wizard in the game, independently for each one. The skin is only visible on your own screen; other players see your and their own skins as usual. Click **STYLE** in the battle mod menu (mod button at the top left) or press **F4** to open the window and choose a skin for each wizard (Apprentice → Forgemaster → Wizard Lord → Wizard King → Demigod → God).
 
 A `*` next to a wizard's name indicates the displayed skin differs from their actual skin.
 
-🎄 Toggle **Winter Mode** in the F4 overlay to let snow fall over the battlefield, place festive hats on wizards and selected creatures and a few more surprises waiting to be found.
+The same window holds more looks for your battlefield:
 
-🐉 Toggle **Dragon Skins** in the F4 overlay to summon Emerald and Ruby Dragons! The secret to their appearance, though, is yours to uncover through arcane studies.
+🎄 **Winter** comes in three parts, mix them as you like: the **Winter Skin** covers the battlefield in snow and puts festive hats on wizards and selected creatures, **Snow** lets it fall lightly or heavily, and the **Snowman** takes the place of the Shadow Tree.
 
-🔅 Dim **Team Markers** in the F4 overlay to fade the colored team highlights. Ideal for clean screenshots, especially paired with MapCam's UI hide, or for the extra challenge of guessing which unicorn is yours mid-battle.
+🐉 Turn on the **Dragon Skin** to summon Emerald and Ruby Dragons! The secret to their appearance, though, is yours to uncover through arcane studies.
 
-🏷️ Toggle **Class Suffix** in the F4 overlay to append the class to wizard names in battle. A complete taboo reference is available [here](https://wwwweb.github.io/CRMod/cr-taboo-reference.html).
+🔅 Dim the **Team Markers** to fade the colored team highlights. Ideal for clean screenshots, especially with the battle UI hidden, or for the extra challenge of guessing which unicorn is yours mid-battle.
+
+🏷️ Turn on the **Class Suffix** to append the class to wizard names in battle. A complete taboo reference is available [here](https://wwwweb.github.io/CRMod/cr-taboo-reference.html).
 
 ---
 
@@ -338,14 +355,14 @@ For the **first installation**, apply the following steps:
    - **Linux/Mac:** see [below](#linux--mac)
 
    > ⚠️ Make sure you download the BepInEx version that matches your Chaos Reborn installation (32/64 bit). In your Chaos Reborn folder you will find either `ChaosRebornWin64.exe` or `ChaosRebornWin32.exe`. Use BepInEx 5.4.x only - version 6 is not compatible.
-2. Download **`CRMod-v1.14.0.zip`** from the [Releases page](https://github.com/wwwweb/CRMod/releases) and extract it into the same folder. The files will drop into the right places automatically
+2. Download **`CRMod-v1.15.0.zip`** from the [Releases page](https://github.com/wwwweb/CRMod/releases) and extract it into the same folder. The files will drop into the right places automatically
    > 🧙 Advanced wizardry: Those who know what they are doing may alternatively download individual mod files or clone the repository directly into their Chaos Reborn folder.
 3. Launch the game once, then close it. BepInEx will finalize its setup.
 4. Launch the game again. Now the mods are active.
    > Troubleshooting: If you are not sure if BepInEx and CRMod loaded, check `BepInEx\LogOutput.log`. The mod names should appear there.
 
 For **updating from a previous version** of CRMod:
-- If you are updating from CRMod v1.11.0 or newer, use the Chaos Manager. Click on the Mod Manager button on the login screen and check for updates. Alternatively, update can be applied manually like for versions below v1.11.0.
+- If you are updating from CRMod v1.11.0 or newer, use the Chaos Manager. Click on the **MODS** button (called **Mod Manager** before v1.15.0) on the login screen and check for updates. Alternatively, update can be applied manually like for versions below v1.11.0.
 - If you are updating from a version below CRMod v1.11.0, apply steps 2 and 4 of the installation procedure above (i.e. CRMod download and extract, game launch). Steps 1 and 3 can be omitted.
 
 
@@ -408,7 +425,7 @@ To enable or disable individual mods without uninstalling, use the Chaos Manager
 
 The chat command mod supports multiple configurable report formats. Reports can optionally be sent to Discord.
 
-1. Launch the game with the Chat Command mod active. On first launch, an initial configuration is created in `BepInEx\config\CRMod.ChatCommand.cfg`. You can test the report feature by typing `/report` in battle chat. The report should appear in chat (visible only to you by default) and is copied to clipboard for manual transport.
+1. Launch the game with the Chat Command mod active. On first launch, an initial configuration is created in `BepInEx\config\CRMod.ChatCommand.cfg`. You can test the report feature with the **REPORT** button on the end screen or by typing `/report` in battle chat. With the command, the report should appear in chat (visible only to you by default) and is copied to clipboard for manual transport.
 2. If you want to configure own report formats, open `BepInEx\config\CRMod.ChatCommand.cfg` in any text editor. It provides two pre-defined report formats and a help to add your own format. The different formats can be used in game by typing `/report formatname`.
 3. If you want to connect to Discord, in your Discord server: **Server Settings → Integrations → Webhooks → New Webhook**
 4. Copy the Webhook URL and set it in the config file `BepInEx\config\CRMod.ChatCommand.cfg` at the according format
@@ -446,7 +463,7 @@ Tested under Windows 11 with the Steam version (64 bit) and GOG version (32 bit)
 
 ## 📜 License
 
-Code: [MIT](LICENSE) — © 2026 Blubber
+Code: [MIT](LICENSE) — © 2026-2027 Blubber
 
 Images (`BepInEx/config/maps/`): [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -467,22 +484,32 @@ Images (`BepInEx/config/maps/`): [CC BY-SA 4.0](https://creativecommons.org/lice
 </tr>
 <tr>
 <td align="center">
-<img src="https://wwwweb.github.io/CRMod/images/mods/wp.gif" width="30%"/><br/>
-<sub><b>Battle Emotes</b> - <code>!wp</code></sub>
+<img src="https://wwwweb.github.io/CRMod/images/mods/emotes.jpg" width="80%"/><br/>
+<sub><b>Battle Emotes</b> - Emote menu</sub>
 </td>
 <td align="center">
-<img src="https://wwwweb.github.io/CRMod/images/mods/botcamp.jpg" width="100%"/><br/>
-<sub><b>Bot Camp</b></sub>
+<img src="https://wwwweb.github.io/CRMod/images/mods/wp.gif" width="30%"/><br/>
+<sub><b>Battle Emotes</b> - <code>!wp</code></sub>
 </td>
 </tr>
 <tr>
 <td align="center">
-<img src="https://wwwweb.github.io/CRMod/images/mods/botrevenge.jpg" width="70%"/><br/>
-<sub><b>Bot Revenge</b></sub>
+<img src="https://wwwweb.github.io/CRMod/images/mods/botcamp.jpg" width="100%"/><br/>
+<sub><b>Bot Camp</b></sub>
 </td>
 <td align="center">
-<img src="https://wwwweb.github.io/CRMod/images/mods/chaosmanager.jpg" width="50%"/><br/>
+<img src="https://wwwweb.github.io/CRMod/images/mods/botrevenge.jpg" width="80%"/><br/>
+<sub><b>Bot Revenge, Replay & Chat Commands</b> - Rematch, Save Replay & Report</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://wwwweb.github.io/CRMod/images/mods/chaosmanager.jpg" width="70%"/><br/>
 <sub><b>Chaos Manager</b></sub>
+</td>
+<td align="center">
+<img src="https://wwwweb.github.io/CRMod/images/mods/chatcommand-report.jpg" width="100%"/><br/>
+<sub><b>Chat Commands</b> - Report</sub>
 </td>
 </tr>
 <tr>
@@ -491,7 +518,7 @@ Images (`BepInEx/config/maps/`): [CC BY-SA 4.0](https://creativecommons.org/lice
 <sub><b>Chat Commands</b> - Discord report</sub>
 </td>
 <td align="center">
-<img src="https://wwwweb.github.io/CRMod/images/mods/equipsort.jpg" width="100%"/><br/>
+<img src="https://wwwweb.github.io/CRMod/images/mods/equipsort.jpg" width="80%"/><br/>
 <sub><b>Equip Sort</b></sub>
 </td>
 </tr>
@@ -511,48 +538,68 @@ Images (`BepInEx/config/maps/`): [CC BY-SA 4.0](https://creativecommons.org/lice
 <sub><b>Infinite Wardrobe</b></sub>
 </td>
 <td align="center">
-<img src="https://wwwweb.github.io/CRMod/images/mods/mapcam-zoom.jpg" width="100%"/><br/>
-<sub><b>Map Cam</b> - Zoom & UI hide</sub>
+<img src="https://wwwweb.github.io/CRMod/images/mods/limboluck.jpg" width="80%"/><br/>
+<sub><b>Limbo Luck</b></sub>
 </td>
 </tr>
 <tr>
+<td align="center">
+<img src="https://wwwweb.github.io/CRMod/images/mods/magememo.jpg" width="100%"/><br/>
+<sub><b>Mage Memo</b></sub>
+</td>
+<td align="center">
+<img src="https://wwwweb.github.io/CRMod/images/mods/mapcam-keys.jpg" width="90%"/><br/>
+<sub><b>Map Cam</b> - Battle mod menu & camera keys</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://wwwweb.github.io/CRMod/images/mods/mapcam-zoom.jpg" width="100%"/><br/>
+<sub><b>Map Cam</b> - Zoom & UI hide</sub>
+</td>
 <td align="center">
 <img src="https://wwwweb.github.io/CRMod/images/mods/mappreview.jpg" width="100%"/><br/>
 <sub><b>Map Preview</b></sub>
 </td>
+</tr>
+<tr>
 <td align="center">
 <img src="https://wwwweb.github.io/CRMod/images/mods/mapsetup.jpg" width="100%"/><br/>
 <sub><b>Map Setup & Map Preview</b></sub>
 </td>
-</tr>
-<tr>
 <td align="center">
 <img src="https://wwwweb.github.io/CRMod/images/mods/randomequip.jpg" width="100%"/><br/>
 <sub><b>Random Equip & Fabric Fix</b></sub>
 </td>
-<td align="center">
-<img src="https://wwwweb.github.io/CRMod/images/mods/replay.jpg" width="60%"/><br/>
-<sub><b>Replay</b></sub>
-</td>
 </tr>
 <tr>
+<td align="center">
+<img src="https://wwwweb.github.io/CRMod/images/mods/replay.jpg" width="70%"/><br/>
+<sub><b>Replay</b></sub>
+</td>
 <td align="center">
 <img src="https://wwwweb.github.io/CRMod/images/mods/setupwizard.jpg" width="100%"/><br/>
 <sub><b>Setup Wizard</b></sub>
 </td>
+</tr>
+<tr>
 <td align="center">
 <img src="https://wwwweb.github.io/CRMod/images/mods/taboodisplay.jpg" width="100%"/><br/>
 <sub><b>Taboo Display</b></sub>
 </td>
-</tr>
-<tr>
 <td align="center">
 <img src="https://wwwweb.github.io/CRMod/images/mods/teamping.jpg" width="100%"/><br/>
 <sub><b>Team Ping</b></sub>
 </td>
+</tr>
+<tr>
 <td align="center">
 <img src="https://wwwweb.github.io/CRMod/images/mods/wizardskin.jpg" width="100%"/><br/>
-<sub><b>Wizard Skin</b> - Dragon Skin & Winter Mode</sub>
+<sub><b>Wizard Skin</b> - Dragon Skin & Winter Skin</sub>
+</td>
+<td align="center">
+<img src="https://wwwweb.github.io/CRMod/images/mods/wizardskin-winter.jpg" width="100%"/><br/>
+<sub><b>Wizard Skin</b> - Winter Skin, Snow & Snowman</sub>
 </td>
 </tr>
 <tr>
